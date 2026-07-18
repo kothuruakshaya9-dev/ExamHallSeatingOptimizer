@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Page ===== */
+body {
+    margin: 0;
+    background: #eeeeee;
+    color: #000;
+}
+
+/* ===== Header ===== */
+h1 {
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+    background: #ffffff;
+    border-bottom: 2px solid #000;
+    font-size: 22px;
+}
+
+/* ===== Form Section ===== */
+.form {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #000;
+}
+
+.form label {
+    display: inline-block;
+    width: 220px;
+    font-weight: bold;
+}
+
+.form input {
+    width: 200px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #000;
+}
+
+.form button {
+    display: block;
+    margin: 15px auto 0;
+    padding: 8px 30px;
+    font-weight: bold;
+    border: 1px solid #000;
+    background: #ddd;
+    cursor: pointer;
+}
+
+/* ===== Branch Inputs ===== */
+#branchInputs {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 15px;
+    border: 1px solid #000;
+}
+
+#branchInputs label {
+    display: inline-block;
+    width: 120px;
+    font-weight: bold;
+}
+
+#branchInputs input {
+    width: 120px;
+    margin-right: 10px;
+    border: 1px solid #000;
+}
+
+/* ===== Output ===== */
+#output {
+    width: 95%;
+    margin: 20px auto;
+}
+
+/* ===== Room ===== */
+.room {
+    margin-bottom: 40px;
+    background: #ffffff;
+    padding: 15px;
+    border: 2px solid #000;
+}
+
+/* ===== Room Title ===== */
+.room h2 {
+    text-align: center;
+    margin: 0 0 10px;
+    text-transform: uppercase;
+}
+
+/* ===== Icons Line ===== */
+.icons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* ===== Seating Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #000;
+    height: 50px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+/* ===== PDF Print ===== */
+@media print {
+    .form, button {
+        display: none;
+    }
+
+    .room {
+        page-break-after: always;
+    }
+}

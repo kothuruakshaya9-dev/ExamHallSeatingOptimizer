@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exam Hall Seating Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Exam Hall Seating Optimizer</h1>
+
+<div class="form">
+    <label>Number of Rooms:</label>
+    <input type="number" id="rooms" min="1" value="1"><br>
+
+    <label>Number of Branches:</label>
+    <input type="number" id="branches" min="1"><br>
+
+    <label>Rows per Room:</label>
+    <input type="number" id="rows" min="1"><br>
+
+    <label>Columns per Room (Benches):</label>
+    <input type="number" id="cols" min="1"><br>
+
+    <button onclick="generate()">Generate Seating</button>
+</div>
+
+<hr>
+
+<h3>Branch Details</h3>
+<div id="branchInputs"></div>
+
+<hr>
+
+<div id="output"></div>
+
+<button onclick="printPDF()">Download PDF</button>
+
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+</body>
+</html>
